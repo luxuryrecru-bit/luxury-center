@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luxury Center — ProCall</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-white text-gray-900 antialiased">
+  <header class="bg-white shadow-md fixed top-0 w-full z-30">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-purple-600 to-indigo-600 text-white flex items-center justify-center font-bold">LC</div>
+        <div>
+          <div class="text-lg font-semibold">Luxury Center</div>
+          <div class="text-xs text-gray-600">ProCall — Centre d'appel</div>
+        </div>
+      </a>
+      <nav class="flex gap-6 text-sm">
+        <a href="services.html" class="hover:text-purple-600">Services</a>
+        <a href="about.html" class="hover:text-purple-600">Pourquoi nous</a>
+        <a href="recrutement.html" class="hover:text-purple-600">Recrutement</a>
+        <a href="contact.html" class="hover:text-purple-600">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="pt-24">
+    <section class="max-w-6xl mx-auto px-6 py-16 text-center">
+      <h1 class="text-5xl font-extrabold text-gray-900">Luxury Center — ProCall</h1>
+      <p class="mt-4 text-lg text-gray-700">Centre d'appel professionnel — Télévente, Prise de rendez-vous, Support client.</p>
+      <div class="mt-6 flex justify-center gap-4">
+        <a href="services.html" class="px-5 py-3 rounded-xl bg-purple-600 text-white font-semibold">Nos Services</a>
+        <a href="contact.html" class="px-5 py-3 rounded-xl border border-purple-300 text-purple-700 font-semibold">Contact</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t py-6 text-center text-sm text-gray-500 mt-10">
+    © 2025 Luxury Center — ProCall | Contact : <a href="mailto:luxury.recru@gmail.com" class="underline">luxury.recru@gmail.com</a>
+  </footer>
+</body>
+</html>
